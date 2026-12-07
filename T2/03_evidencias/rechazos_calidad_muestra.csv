@@ -1,0 +1,21 @@
+id,tabla_origen,fila_origen,regla,descripcion,valor
+1,Contaminantes,402,RC-02,Concentración negativa (físicamente imposible),-2.02
+2,Contaminantes,577,RC-01,Nulo en clave (estación/fecha/hora/contaminante/concentración),"{'codigo_estacion': '', 'fecha': '2024-07-04', 'hora': '16', 'contaminante': 'NO2', 'concentracion':"
+3,Contaminantes,762,RC-01,Nulo en clave (estación/fecha/hora/contaminante/concentración),"{'codigo_estacion': '', 'fecha': '2024-07-01', 'hora': '0', 'contaminante': 'NO2', 'concentracion': "
+4,Contaminantes,787,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('CDM', '2024-07-06', 11, 'PM2.5')"
+5,Contaminantes,993,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('CDM', '2024-07-05', 10, 'NO2')"
+6,Contaminantes,1041,RC-02,Concentración negativa (físicamente imposible),-7.34
+7,Contaminantes,1256,RC-02,Concentración negativa (físicamente imposible),-3.39
+8,Contaminantes,1530,RC-01,Nulo en clave (estación/fecha/hora/contaminante/concentración),"{'codigo_estacion': '', 'fecha': '2024-07-02', 'hora': '19', 'contaminante': 'PM2.5', 'concentracion"
+9,Contaminantes,1551,RC-02,Concentración negativa (físicamente imposible),-10.15
+10,Contaminantes,1642,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('VMT', '2024-07-02', 11, 'PM2.5')"
+11,Contaminantes,1797,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('STA', '2024-07-07', 14, 'PM10')"
+12,Contaminantes,1800,RC-05,Código de estación no existe en Dim_Estacion,XXX
+13,Contaminantes,2135,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('STA', '2024-07-01', 0, 'PM10')"
+14,Contaminantes,2395,RC-01,Nulo en clave (estación/fecha/hora/contaminante/concentración),"{'codigo_estacion': '', 'fecha': '2024-07-01', 'hora': '22', 'contaminante': 'PM10', 'concentracion'"
+15,Contaminantes,2537,RC-05,Código de estación no existe en Dim_Estacion,XXX
+16,Contaminantes,2561,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('ATE', '2024-07-02', 1, 'PM2.5')"
+17,Contaminantes,2895,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('CRB', '2024-07-06', 6, 'PM2.5')"
+18,Contaminantes,3145,RC-05,Código de estación no existe en Dim_Estacion,XXX
+19,Contaminantes,3309,RC-02,Concentración negativa (físicamente imposible),-9.74
+20,Contaminantes,3604,RC-03,"Duplicado en (estación, fecha, hora, contaminante)","('SJL', '2024-07-05', 16, 'PM10')"

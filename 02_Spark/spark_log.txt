@@ -1,0 +1,92 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+RC-01 nulos en clave: 7
+RC-02 concentración negativa: 9
+RC-03 duplicados (filas sobrantes, conteo bruto): 22
+  Nota: el ETL registra RC-03=13 porque aplica las reglas en orden y 9
+  de esas filas duplicadas ya fueron rechazadas antes por RC-02 (negativas).
+  13 + 9 = 22. El total de válidos coincide igual: 4791.
+RC-05 estación/contaminante no válido: 5
+Válidos F1 (Spark): 4791  (ETL T2: 4791)
+--- Q1 (Spark-SQL): % horas sobre ECA por contaminante ---
++------------+-----+-----+---------+--------+------+
+|contaminante|total|sobre|pct_sobre|promedio|maximo|
++------------+-----+-----+---------+--------+------+
+|        PM10| 1597|  259|    16.22|   71.12|161.27|
+|       PM2.5| 1590|  146|     9.18|   30.97| 76.28|
+|         NO2| 1604|    0|     0.00|   49.92|125.26|
++------------+-----+-----+---------+--------+------+
+--- Q2 (Spark-SQL): top estaciones por horas 'Insalubre para grupos sensibles' ---
++---------------+------------------+
+|codigo_estacion|horas_insalubre_GS|
++---------------+------------------+
+|            ATE|                57|
+|            SJL|                57|
+|            CDM|                47|
+|            CRB|                42|
+|            SMP|                40|
+|            PPD|                38|
+|            HCH|                36|
+|            SBJ|                36|
+|            VMT|                27|
+|            STA|                25|
++---------------+------------------+
+--- Q3 (Spark-SQL): promedio por turno (Madrugada 0-5, Mañana 6-11, Tarde 12-17, Noche 18-23) ---
++---------+------------+--------+---+
+|    turno|contaminante|promedio|  n|
++---------+------------+--------+---+
+|Madrugada|         NO2|   28.94|394|
+|Madrugada|        PM10|   42.23|402|
+|Madrugada|       PM2.5|    18.3|400|
+|   Mañana|         NO2|   61.91|407|
+|   Mañana|        PM10|   88.67|397|
+|   Mañana|       PM2.5|   38.12|405|
+|    Noche|         NO2|   61.26|397|
+|    Noche|        PM10|   87.14|397|
+|    Noche|       PM2.5|   38.48|389|
+|    Tarde|         NO2|   47.18|406|
+|    Tarde|        PM10|   66.85|401|
+|    Tarde|       PM2.5|   29.08|396|
++---------+------------+--------+---+
+--- Q4 (Spark-SQL): promedio diario de PM10 ---
++----------+-------------+---+
+|     fecha|pm10_promedio|  n|
++----------+-------------+---+
+|2024-07-01|        72.77|223|
+|2024-07-02|         70.8|229|
+|2024-07-03|        74.56|230|
+|2024-07-04|        74.36|234|
+|2024-07-05|        67.94|223|
+|2024-07-06|        67.52|229|
+|2024-07-07|        69.77|229|
++----------+-------------+---+
+--- Q5 (Spark-SQL): contexto meteo medio por estación (join con F2) ---
++---------------+----------+---------+----------+
+|codigo_estacion|temp_media|hum_media|prec_media|
++---------------+----------+---------+----------+
+|            ATE|     21.22|    78.28|      0.13|
+|            CDM|     21.57|    77.91|      0.11|
+|            CRB|     21.34|    78.78|      0.09|
+|            HCH|     21.61|    78.15|      0.11|
+|            PPD|     21.36|    78.24|      0.11|
+|            SBJ|     21.44|    78.49|      0.13|
+|            SJL|     21.24|    79.42|      0.07|
+|            SMP|     21.62|    77.03|      0.07|
+|            STA|     21.67|    77.25|      0.08|
+|            VMT|     21.45|    78.95|      0.06|
++---------------+----------+---------+----------+
+--- Q6 (DataFrame API): % sobre ECA por estación ---
++---------------+-----+---------+
+|codigo_estacion|total|pct_sobre|
++---------------+-----+---------+
+|            SJL|  472|    12.08|
+|            ATE|  485|    11.75|
+|            CDM|  467|    10.06|
+|            CRB|  480|     8.75|
+|            SMP|  483|     8.28|
+|            PPD|  478|     7.95|
+|            HCH|  485|     7.42|
+|            SBJ|  488|     7.38|
+|            VMT|  473|     5.71|
+|            STA|  480|     5.21|
++---------------+-----+---------+
+FIN SPARK

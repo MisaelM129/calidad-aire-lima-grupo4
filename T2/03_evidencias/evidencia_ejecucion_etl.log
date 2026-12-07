@@ -1,0 +1,27 @@
+[00:59:39] == EXTRACCIÓN ==
+[00:59:39] F1 contaminantes: 4825 filas leídas de contaminantes_muestra.csv
+[00:59:39] F2 meteorología : 1695 filas leídas de meteorologia_muestra.csv
+[00:59:39] Staging cargado: stg_contaminantes + stg_meteorologia
+[00:59:39] == VALIDACIÓN (RC-01..RC-05) ==
+[00:59:39] Válidas: 4791 mediciones de contaminantes, 1680 registros meteo
+[00:59:39] Rechazadas: 49 filas (detalle en stg_rechazos)
+[00:59:39]   RC-01: 12 filas
+[00:59:39]   RC-02: 9 filas
+[00:59:39]   RC-03: 13 filas
+[00:59:39]   RC-04: 10 filas
+[00:59:39]   RC-05: 5 filas
+[00:59:39] == TRANSFORMACIÓN Y CARGA ==
+[00:59:39] == RESUMEN DE CARGA ==
+[00:59:39]   Dim_Tiempo: 168 filas
+[00:59:39]   Dim_Estacion: 10 filas
+[00:59:39]   Dim_Contaminante: 3 filas
+[00:59:39]   Dim_Categoria: 12 filas
+[00:59:39]   Dim_Condicion: 9 filas
+[00:59:39]   Fact_Medicion: 4791 filas
+[00:59:39] == TRAZABILIDAD (ejemplo) ==
+[00:59:39]   Estación ATE | Insalubre para grupos sensibles | 57 horas
+[00:59:39]   Estación SJL | Insalubre para grupos sensibles | 57 horas
+[00:59:39]   Estación CDM | Insalubre para grupos sensibles | 47 horas
+[00:59:39]   Estación CRB | Insalubre para grupos sensibles | 42 horas
+[00:59:39]   Estación SMP | Insalubre para grupos sensibles | 40 horas
+[00:59:39] BD demo: /home/hatch/workspace/t2-base-datos-grupo4/02_etl/dm_calidad_aire_demo.db

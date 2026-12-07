@@ -1,0 +1,119 @@
+======================================================================
+KPI — EVALUACIÓN FINAL SEMANA 16 | GRUPO 4 CASO 8
+======================================================================
+
+[CONTROL] Fact_Medicion: 4791 filas
+[CONTROL] Dim_Tiempo: 168
+[CONTROL] Dim_Estacion: 10
+[CONTROL] Dim_Contaminante: 3
+[CONTROL] Dim_Categoria: 12
+[CONTROL] Dim_Condicion: 9
+[CONTROL] stg_rechazos: 49
+
+[KPI-1] % horas sobre ECA por contaminante (conc > ECA)
+  PM10 (ECA 100.0): 259/1597 = 16.22% sobre ECA | prom 71.12 | máx 161.27
+  PM2.5 (ECA 50.0): 146/1590 = 9.18% sobre ECA | prom 30.97 | máx 76.28
+  NO2 (ECA 200.0): 0/1604 = 0.0% sobre ECA | prom 49.92 | máx 125.26
+
+[KPI-2] % horas sobre ECA por estación
+  SJL: 57/472 = 12.08%
+  ATE: 57/485 = 11.75%
+  CDM: 47/467 = 10.06%
+  CRB: 42/480 = 8.75%
+  SMP: 40/483 = 8.28%
+  PPD: 38/478 = 7.95%
+  HCH: 36/485 = 7.42%
+  SBJ: 36/488 = 7.38%
+  VMT: 27/473 = 5.71%
+  STA: 25/480 = 5.21%
+
+[KPI-3] Horas 'Insalubre para grupos sensibles' por estación
+  SJL: 57 horas
+  ATE: 57 horas
+  CDM: 47 horas
+  CRB: 42 horas
+  SMP: 40 horas
+  PPD: 38 horas
+  SBJ: 36 horas
+  HCH: 36 horas
+  VMT: 27 horas
+  STA: 25 horas
+
+[KPI-4] Distribución por categoría (horas) por contaminante
+  NO2 | Buena: 1580
+  NO2 | Moderada: 24
+  PM10 | Moderada: 875
+  PM10 | Buena: 463
+  PM10 | Insalubre para grupos sensibles: 259
+  PM2.5 | Moderada: 1417
+  PM2.5 | Insalubre para grupos sensibles: 146
+  PM2.5 | Buena: 27
+
+[KPI-5] Concentración promedio por turno y contaminante
+  Madrugada | NO2: prom 28.94 (n=394)
+  Madrugada | PM10: prom 42.23 (n=402)
+  Madrugada | PM2.5: prom 18.3 (n=400)
+  Mañana | NO2: prom 61.91 (n=407)
+  Mañana | PM10: prom 88.67 (n=397)
+  Mañana | PM2.5: prom 38.12 (n=405)
+  Noche | NO2: prom 61.26 (n=397)
+  Noche | PM10: prom 87.14 (n=397)
+  Noche | PM2.5: prom 38.48 (n=389)
+  Tarde | NO2: prom 47.18 (n=406)
+  Tarde | PM10: prom 66.85 (n=401)
+  Tarde | PM2.5: prom 29.08 (n=396)
+
+[KPI-6] Concentración promedio por día y contaminante
+  2024-07-01 | NO2: prom 51.35 (n=231)
+  2024-07-01 | PM10: prom 72.77 (n=223)
+  2024-07-01 | PM2.5: prom 32.45 (n=224)
+  2024-07-02 | NO2: prom 51.0 (n=233)
+  2024-07-02 | PM10: prom 70.8 (n=229)
+  2024-07-02 | PM2.5: prom 30.99 (n=225)
+  2024-07-03 | NO2: prom 52.05 (n=230)
+  2024-07-03 | PM10: prom 74.56 (n=230)
+  2024-07-03 | PM2.5: prom 32.63 (n=225)
+  2024-07-04 | NO2: prom 50.72 (n=232)
+  2024-07-04 | PM10: prom 74.36 (n=234)
+  2024-07-04 | PM2.5: prom 31.66 (n=225)
+  2024-07-05 | NO2: prom 48.02 (n=231)
+  2024-07-05 | PM10: prom 67.94 (n=223)
+  2024-07-05 | PM2.5: prom 29.91 (n=228)
+  2024-07-06 | NO2: prom 47.65 (n=223)
+  2024-07-06 | PM10: prom 67.52 (n=229)
+  2024-07-06 | PM2.5: prom 29.12 (n=231)
+  2024-07-07 | NO2: prom 48.55 (n=224)
+  2024-07-07 | PM10: prom 69.77 (n=229)
+  2024-07-07 | PM2.5: prom 30.13 (n=232)
+
+[KPI-7] Contexto meteorológico medio por estación (solo hechos con meteo)
+  ATE: 21.05 °C | 77.95 % HR | 0.13 mm (n=485)
+  CDM: 21.56 °C | 77.86 % HR | 0.11 mm (n=467)
+  CRB: 21.38 °C | 78.75 % HR | 0.09 mm (n=480)
+  HCH: 21.61 °C | 77.81 % HR | 0.11 mm (n=485)
+  PPD: 21.17 °C | 77.75 % HR | 0.11 mm (n=478)
+  SBJ: 21.29 °C | 78.08 % HR | 0.12 mm (n=488)
+  SJL: 21.28 °C | 79.5 % HR | 0.07 mm (n=472)
+  SMP: 21.61 °C | 77.0 % HR | 0.08 mm (n=483)
+  STA: 21.48 °C | 76.97 % HR | 0.09 mm (n=480)
+  VMT: 21.38 °C | 78.67 % HR | 0.05 mm (n=473)
+
+[KPI-8] Rechazos por regla (stg_rechazos)
+  RC-01: 12
+  RC-02: 9
+  RC-03: 13
+  RC-04: 10
+  RC-05: 5
+
+[KPI-9] Ejemplo de trazabilidad
+  SMP 2024-07-02 07:00 PM10 103.54 µg/m³ -> Insalubre para grupos sensibles
+
+[KPI-10] Peor día (horas sobre ECA) y peor turno
+  Peor día: 2024-07-03 con 73 horas sobre ECA
+  Turno Mañana: 211/1209 horas sobre ECA
+  Turno Noche: 189/1183 horas sobre ECA
+  Turno Tarde: 5/1203 horas sobre ECA
+  Turno Madrugada: 0/1196 horas sobre ECA
+
+CSV guardado: /home/hatch/workspace/final-base-datos-semana16/03_KPI_Dashboard/kpi_resultados.csv (120 filas)
+FIN
