@@ -60,6 +60,3 @@ Datos de **muestra** con la estructura real del SENAMHI (semana 01–07/07/2024)
 La meteorología es de muestra: el portal del SENAMHI no ofrece descargas para
 las 10 estaciones REMCA (verificado 18/10/2026). Los resultados no son mediciones
 oficiales en tiempo real ni representan todo Lima ni todo el año.
-
-**No se subió nada a Blackboard.** La entrega es este ZIP, para que el equipo lo
-revise y lo suba por su cuenta.
